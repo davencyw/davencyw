@@ -1,0 +1,14 @@
+{
+  "user": "davencyw",
+  "greeting": "Hi there, I'm a",
+  "role": "Senior AI/ML/GPU Engineer",
+  "section": "Projects",
+  "projects": [
+    {
+      "title": "Cutting Through the Noise",
+      "description": "AI Paper Curation with LLMs and RLHF",
+      "link": "https://davencyw.github.io/davencyw.net/projects/paperviewer.html",
+      "pattern": "denoise"
+    }
+  ]
+}
