@@ -291,7 +291,7 @@ def top_bar(W, TOP, left, right=""):
 # ---------------------------------------------------------------- header
 
 def header(cfg):
-    W, TOP, BAN, PAN = 840, 36, 220, 150
+    W, TOP, BAN, PAN = 840, 0, 220, 150
     H = TOP + BAN + PAN
     banner = halftone(0, TOP, W, BAN, field_diag(W, BAN, seed=7), pitch=6, fade_bottom=0.35)
 
@@ -311,7 +311,6 @@ def header(cfg):
     <use href="#banner"/>
   </mask>
 </defs>""",
-        *top_bar(W, TOP, cfg["user"], f'github.com/{cfg["user"]}'),
         f'<g id="banner">{banner}</g>',
         f'<rect x="0" y="{TOP}" width="{W}" height="{BAN}" fill="url(#sheen)" mask="url(#dots)"/>',
         f'<rect x="0" y="{TOP + BAN}" width="{W}" height="{PAN}" fill="{PANEL}"/>',
